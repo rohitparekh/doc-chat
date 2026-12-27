@@ -1,0 +1,24 @@
+{
+  "answerable": [
+    { "question": "When does the library close on Saturdays?", "file": "opening-hours.md", "passage": "closes at 16:00" },
+    { "question": "Which evening is the library open late?", "file": "opening-hours.md", "passage": "first Thursday of each month" },
+    { "question": "Is the library open on Mondays?", "file": "opening-hours.md", "passage": "closed on Sunday and Monday" },
+    { "question": "What happens if my book is due during the August closure?", "file": "opening-hours.md", "passage": "up to seven days after it reopens" },
+    { "question": "How many items can a 12-year-old take home?", "file": "borrowing-rules.md", "passage": "Members under 16 can borrow up to 8" },
+    { "question": "How long can I keep a film?", "file": "borrowing-rules.md", "passage": "films for 7 days" },
+    { "question": "Can I extend my loan if someone else wants the book?", "file": "borrowing-rules.md", "passage": "unless another member has reserved it" },
+    { "question": "What is the most I would pay for bringing one item back late?", "file": "borrowing-rules.md", "passage": "maximum of 5 euros per item" },
+    { "question": "Which room should I book for a talk with 25 guests?", "file": "room-hire.txt", "passage": "The Maple Room seats 30 people" },
+    { "question": "Can someone who uses a wheelchair get to the Attic Studio?", "file": "room-hire.txt", "passage": "reached by stairs only" },
+    { "question": "Is there a discount for charities?", "file": "room-hire.txt", "passage": "Registered charities pay half price" },
+    { "question": "Can we serve warm soup at our event?", "file": "room-hire.txt", "passage": "Hot food and candles are not allowed" },
+    { "question": "How old do I have to be to volunteer?", "file": "volunteer-guide.md", "passage": "at least 15 years old" },
+    { "question": "How long is a volunteer shift?", "file": "volunteer-guide.md", "passage": "A shift lasts three hours" },
+    { "question": "Who pays for the background check for home delivery?", "file": "volunteer-guide.md", "passage": "which the library pays for" }
+  ],
+  "unanswerable": [
+    "What is the library's phone number?",
+    "How much does it cost to print a page in colour?",
+    "Who founded the library?"
+  ]
+}
